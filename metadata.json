@@ -1,0 +1,7 @@
+{
+  "name": "ProFlow Plumbing",
+  "description": "Professional 24/7 plumbing services website featuring fast emergency dispatch, online quote booking, service catalog, customer testimonials, and verified local expertise.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
